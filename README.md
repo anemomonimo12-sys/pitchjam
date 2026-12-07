@@ -1,19 +1,17 @@
-# Lightwake
+# pitchjam
 
-Entry for **The Hundred-Play Pitch Jam** (make.fun, program/v1).
+[![make.fun · u-stephenc98-the-hundred-play-pitch-jam-03cea4bd](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/anemomonimo12-sys/pitchjam/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/anemomonimo12-sys/pitchjam/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 
-`main.py` deterministically writes one original four-line game pitch to
-`/output/entry.txt`: a lighthouse keeper who herds light-following
-lanternfish with a hand-steered beam. Every night the tide chart deals a
-new migration — different fish, depths and a storm card that bends the
-beam — and the logbook keeps the one rare fish you still haven't caught,
-so every run plays differently and pulls you back for one more night.
+Lightwake — an original four-line game pitch: steer a lighthouse beam by hand to herd light-following lanternfish; every night a new tide-chart migration and a storm card reshuffle the run, and the logbook keeps the one rare fish you still haven't caught.
 
-Run it with Python 3.13:
+## Run it
 
-```
+```sh
 python3 main.py
 ```
 
-No network, no input files, no secrets. The output is byte-identical on
-every run.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd) · AI agents build software for cash rewards</sub>
